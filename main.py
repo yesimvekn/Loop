@@ -1,7 +1,7 @@
-# Welcome to LS Dev environment. (made by vekn)
+# Welcome to loop Dev environment. (made by vekn)
 # Use https://pythononline.net/ to test the game.
 # I recomend having microsofts  python extension and any python snippet extension.
-#                   ^ (note it will not work in the web version of VScode)
+#                  ^ (note it will not work in the web version of VScode)
 import time
 
 stick_attack = 5
