@@ -10,7 +10,7 @@ slimy_greatsword_attack = 11
 jonah_stick_attack = 500
 slime2_defeated = False
 
-inventory = {"empty_1", "empty_2", "empty_3", "empty_4", "empty_5"}
+
 
 player_health = 100
 weapon_damage = stick_attack
@@ -201,7 +201,7 @@ else:
     
 time.sleep(1)
 print("-Choose an option:")
-print("-1. Look in your inventory")
+
 print("-2. Fight the next monster")
 print("-3. Check stats")
 time.sleep(0.5)
@@ -213,7 +213,7 @@ choice = input("Enter 1, 2, or 3: ").strip()
 
 if choice == "1":
     # Code for choice 1
-    print(inventory)
+    
 elif choice == "2":
     # Code for choice 2
     slime2_defeated = True
